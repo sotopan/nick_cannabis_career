@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nick Couturier's Cannabis Career</title>
+  <meta name="description" content="Nick Couturier's Cannabis Career — 12-page graphic narrative with public record citations." />
+  <meta property="og:title" content="Nick Couturier's Cannabis Career" />
+  <meta property="og:description" content="12-page graphic narrative with public record citations." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="images/page_01.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nick Couturier's Cannabis Career" />
+  <meta name="twitter:image" content="images/page_01.jpg" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f8;
+      --text: #18181b;
+      --muted: #71717a;
+      --border: #e4e4e7;
+      --link: #1d4ed8;
+      --shadow: 0 6px 28px rgba(0, 0, 0, 0.08);
+    }
+    [data-theme="dark"] {
+      --bg: #0f1115;
+      --surface: #181b22;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --border: #27272a;
+      --link: #60a5fa;
+      --shadow: 0 8px 34px rgba(0, 0, 0, 0.55);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--text);
+      z-index: 60;
+      transition: width 0.08s linear;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .pill {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      text-decoration: none;
+    }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .btn:hover { border-color: var(--muted); }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    header.article-head {
+      max-width: 820px;
+      margin: 0 auto 36px;
+      text-align: left;
+    }
+    header.article-head h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+    }
+    header.article-head p.hint {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .pages {
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+    .page-figure {
+      margin: 0;
+      text-align: center;
+    }
+    .page-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      background: #ffffff;
+    }
+    .page-figure figcaption {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    section.citations {
+      max-width: 820px;
+      margin: 56px auto 0;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+    section.citations h2 {
+      margin: 0 0 18px;
+      font-size: 1.45rem;
+      letter-spacing: -0.015em;
+    }
+    section.citations h3 {
+      margin: 24px 0 10px;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+    section.citations ul {
+      margin: 8px 0 18px;
+      padding-left: 22px;
+    }
+    section.citations li {
+      margin-bottom: 6px;
+    }
+    section.citations a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+    .ext-links {
+      margin-top: 22px;
+      padding: 16px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.94rem;
+    }
+    .ext-links div {
+      margin: 4px 0;
+    }
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(8, 10, 14, 0.94);
+      display: none;
+      flex-direction: column;
+    }
+    .lightbox.open { display: flex; }
+    .lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      color: #f4f4f5;
+      font-size: 0.9rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      flex-shrink: 0;
+    }
+    .lb-actions { display: flex; gap: 8px; }
+    .lb-btn {
+      appearance: none;
+      background: rgba(255,255,255,0.12);
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .lb-btn:hover { background: rgba(255,255,255,0.22); }
+    .lb-stage {
+      flex: 1;
+      overflow: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .lb-stage.zoomed {
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+      cursor: zoom-in;
+      background: #ffffff;
+    }
+    .lb-stage.zoomed img {
+      max-width: none;
+      max-height: none;
+      width: auto;
+      height: auto;
+      cursor: zoom-out;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 12px 64px; }
+      .pages { gap: 22px; }
+      .topbar-inner { padding: 10px 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">Nick Couturier's Cannabis Career</div>
+      <div class="controls">
+        <a class="pill" href="#sources">Sources</a>
+        <button class="btn" id="themeToggle" type="button" aria-label="Toggle theme">Dark</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="article-head">
+      <h1>Nick Couturier's Cannabis Career</h1>
+      <p class="hint">Click or tap any page to open full-resolution zoom view (use ← / → keys to flip pages).</p>
+    </header>
+
+    <div class="pages">
+      <figure class="page-figure" data-index="0">
+        <img src="images/page_01.jpg" alt="Nick Couturier's Cannabis Career — Page 1 of 12" width="2688" height="1512" loading="eager" decoding="async" />
+        <figcaption>Page 1 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="1">
+        <img src="images/page_02.jpg" alt="Nick Couturier's Cannabis Career — Page 2 of 12" width="2688" height="1512" loading="eager" decoding="async" />
+        <figcaption>Page 2 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="2">
+        <img src="images/page_03.jpg" alt="Nick Couturier's Cannabis Career — Page 3 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 3 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="3">
+        <img src="images/page_04.jpg" alt="Nick Couturier's Cannabis Career — Page 4 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 4 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="4">
+        <img src="images/page_05.jpg" alt="Nick Couturier's Cannabis Career — Page 5 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 5 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="5">
+        <img src="images/page_06.jpg" alt="Nick Couturier's Cannabis Career — Page 6 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 6 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="6">
+        <img src="images/page_07.jpg" alt="Nick Couturier's Cannabis Career — Page 7 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 7 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="7">
+        <img src="images/page_08.jpg" alt="Nick Couturier's Cannabis Career — Page 8 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 8 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="8">
+        <img src="images/page_09.jpg" alt="Nick Couturier's Cannabis Career — Page 9 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 9 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="9">
+        <img src="images/page_10.jpg" alt="Nick Couturier's Cannabis Career — Page 10 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 10 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="10">
+        <img src="images/page_11.jpg" alt="Nick Couturier's Cannabis Career — Page 11 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 11 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="11">
+        <img src="images/page_12.jpg" alt="Nick Couturier's Cannabis Career — Page 12 of 12" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Page 12 of 12</figcaption>
+      </figure>
+      <figure class="page-figure" data-index="12">
+        <img src="images/page_13.jpg" alt="Nick Couturier's Cannabis Career — Sources &amp; Public Record Citations" width="2688" height="1512" loading="lazy" decoding="async" />
+        <figcaption>Sources &amp; Public Record Citations</figcaption>
+      </figure>
+    </div>
+
+    <section class="citations" id="sources">
+      <h2>Sources &amp; Public Record Citations</h2>
+
+      <h3>Lawsuits Filed Against Nick Couturier (Maricopa County Superior Court, AZ) — <a href="https://superiorcourt.maricopa.gov" target="_blank" rel="noopener noreferrer">superiorcourt.maricopa.gov</a></h3>
+      <ul>
+        <li><em>Dreem Green, Inc. v. Nick Couturier, et al.</em>, Appeal 1 CA-CV 18-0286, CV2017-007455, May 8, 2017</li>
+        <li><em>Ellen Chesler v. Nicholas Couturier, et al.</em>, Consolidated under CV2017-013893, CV2017-008997, June 16, 2017</li>
+        <li><em>Olivia Wilson v. Nicholas Couturier, et al.</em>, Jerald &amp; Ellen Chesler intervenors, CV2017-013893, Oct. 24, 2017</li>
+        <li><em>Charles O'Laughlin v. Nicholas Couturier, et al.</em>, CV2019-006025, Apr. 5, 2019</li>
+      </ul>
+
+      <h3>4Front Corporate Filings &amp; Press Releases — <a href="https://www.prnewswire.com/news/4front-ventures-corp" target="_blank" rel="noopener noreferrer">www.prnewswire.com/news/4front-ventures-corp</a></h3>
+      <ul>
+        <li>4Front Holdings, LLC Press Release (Feb. 26, 2019), <em>4Front Acquisitions In Massachusetts And Arizona</em> (PRNewswire)</li>
+        <li>4Front Holdings LLC Q1 2019 Interim Financial Statements, SEC Exhibit 99.5</li>
+        <li>4Front Holdings LLC Q1 2019 MD&amp;A, SEC Exhibit 99.6</li>
+        <li>4Front Ventures Corp. FY 2019 MD&amp;A, <em>Mar. 2020 Arizona divestiture</em></li>
+        <li>4Front Asset Purchase Agreement (Mar. 20, 2020), SEC Exhibit 4.8</li>
+        <li>4Front Ventures Corp. Form 10-K <em>(incorporated Form 20-F / Form 8-K exhibits)</em></li>
+      </ul>
+
+      <div class="ext-links">
+        <div><strong>SEC EDGAR (4Front Ventures Corp.):</strong> <a href="https://www.sec.gov" target="_blank" rel="noopener noreferrer">www.sec.gov</a></div>
+        <div><strong>Canadian Securities Filings (SEDAR):</strong> <a href="https://www.sedar.com" target="_blank" rel="noopener noreferrer">www.sedar.com</a></div>
+        <div><strong>Arizona Corporation Commission (ACC):</strong> <a href="https://ecorp.azcc.gov" target="_blank" rel="noopener noreferrer">ecorp.azcc.gov</a></div>
+        <div><strong>AZDHS Lottery Results &amp; Live Webcast:</strong> <a href="https://www.azmarijuanalaw.com" target="_blank" rel="noopener noreferrer">www.azmarijuanalaw.com</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-resolution page viewer">
+    <div class="lb-bar">
+      <span id="lbCaption">Page 1 of 12</span>
+      <div class="lb-actions">
+        <button class="lb-btn" id="lbPrev" type="button">← Prev</button>
+        <button class="lb-btn" id="lbNext" type="button">Next →</button>
+        <button class="lb-btn" id="lbZoom" type="button">100% Zoom</button>
+        <button class="lb-btn" id="lbClose" type="button">Close ✕</button>
+      </div>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const urls = ["images/page_01.jpg", "images/page_02.jpg", "images/page_03.jpg", "images/page_04.jpg", "images/page_05.jpg", "images/page_06.jpg", "images/page_07.jpg", "images/page_08.jpg", "images/page_09.jpg", "images/page_10.jpg", "images/page_11.jpg", "images/page_12.jpg", "images/page_13.jpg"];
+      const caps = ["Page 1 of 12", "Page 2 of 12", "Page 3 of 12", "Page 4 of 12", "Page 5 of 12", "Page 6 of 12", "Page 7 of 12", "Page 8 of 12", "Page 9 of 12", "Page 10 of 12", "Page 11 of 12", "Page 12 of 12", "Sources & Public Record Citations"];
+      let idx = 0;
+
+      // Reading progress bar
+      const bar = document.getElementById("progressBar");
+      window.addEventListener("scroll", () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + "%" : "0%";
+      }, { passive: true });
+
+      // Light / dark toggle
+      const themeBtn = document.getElementById("themeToggle");
+      const savedTheme = localStorage.getItem("reader_theme");
+      if (savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "Light";
+      }
+      themeBtn.addEventListener("click", () => {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        document.documentElement.setAttribute("data-theme", isDark ? "light" : "dark");
+        themeBtn.textContent = isDark ? "Dark" : "Light";
+        localStorage.setItem("reader_theme", isDark ? "light" : "dark");
+      });
+
+      // Lightbox viewer
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lbImg");
+      const lbCap = document.getElementById("lbCaption");
+      const lbStage = document.getElementById("lbStage");
+      const lbZoom = document.getElementById("lbZoom");
+
+      function show(i) {
+        idx = (i + urls.length) % urls.length;
+        lbImg.src = urls[idx];
+        lbCap.textContent = caps[idx];
+        lbStage.classList.remove("zoomed");
+        lbZoom.textContent = "100% Zoom";
+        lbStage.scrollTop = 0;
+        lbStage.scrollLeft = 0;
+      }
+      function openLb(i) {
+        show(i);
+        lb.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+      function closeLb() {
+        lb.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      function toggleZoom() {
+        const z = lbStage.classList.toggle("zoomed");
+        lbZoom.textContent = z ? "Fit Screen" : "100% Zoom";
+      }
+
+      document.querySelectorAll(".page-figure").forEach((fig) => {
+        fig.querySelector("img").addEventListener("click", () => openLb(Number(fig.dataset.index)));
+      });
+      document.getElementById("lbPrev").addEventListener("click", () => show(idx - 1));
+      document.getElementById("lbNext").addEventListener("click", () => show(idx + 1));
+      document.getElementById("lbClose").addEventListener("click", closeLb);
+      lbZoom.addEventListener("click", toggleZoom);
+      lbImg.addEventListener("click", toggleZoom);
+      lbStage.addEventListener("click", (e) => { if (e.target === lbStage) closeLb(); });
+
+      window.addEventListener("keydown", (e) => {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLb();
+        else if (e.key === "ArrowRight") show(idx + 1);
+        else if (e.key === "ArrowLeft") show(idx - 1);
+      });
+
+      // Mobile touch swipe in lightbox (when not zoomed)
+      let startX = 0;
+      lbStage.addEventListener("touchstart", (e) => { startX = e.changedTouches[0].clientX; }, { passive: true });
+      lbStage.addEventListener("touchend", (e) => {
+        if (lbStage.classList.contains("zoomed")) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
